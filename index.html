@@ -311,7 +311,8 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
   </div>
   <p class="aguarde" id="aguarde">🔊 Ative o som e assista com atenção. O que eu vou te mostrar não se aprende na faculdade nem na formação continuada.</p>
   <div class="liberado" id="liberado" hidden>
-   <a class="btn pulsa" href="#comecar">Quero ver tudo o que vem no método</a>
+   <p class="agora">Tudo isso por <b>R$ 47</b></p>
+   <a class="btn pulsa" href="#oferta">Quero minha rotina leve</a>
    <p class="nota">Pagamento único, sem mensalidade · 7 dias de garantia</p>
   </div>
  </div>
@@ -595,10 +596,11 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 <script>
 /* ===== CONFIGURAÇÃO DO VÍDEO =====
    VIDEO_ID: o código do vídeo no YouTube (o que vem depois de "v=" no link). Vazio = página normal, sem vídeo.
-   LIBERAR_NO_SEGUNDO: segundo do vídeo em que o botão aparece (2:00 = 120; antes era 5:21 = 321).
+   LIBERAR_NO_SEGUNDO: segundo do vídeo em que o botão aparece. 375 = 6:15, quando o vídeo começa a oferta
+   ("Agora me diz, quanto vale...") e fala o preço (R$ 47 por volta de 6:27), pela transcrição do YouTube.
    LIBERAR_POR_TEMPO: minutos na página depois dos quais a oferta aparece mesmo sem assistir. */
 var VIDEO_ID = "mWX7tUiaXE0";
-var LIBERAR_NO_SEGUNDO = 120;
+var LIBERAR_NO_SEGUNDO = 375;
 var LIBERAR_POR_TEMPO = 2;
 (function(){
  if(!VIDEO_ID) return;
